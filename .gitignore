@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+all_json.zip
+model_checkpoint.joblib
+*.tmp
+.env
+.ipynb_checkpoints/
